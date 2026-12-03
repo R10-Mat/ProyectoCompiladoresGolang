@@ -23,17 +23,9 @@
     </configurations>
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="44ce30e4-1f74-4bbc-a337-fe83a80c535e" name="Changes" comment="fixes">
-      <change beforePath="$PROJECT_DIR$/scripts/run_all_inputs.py" beforeDir="false" afterPath="$PROJECT_DIR$/scripts/run_all_inputs.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/GenCode.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/src/GenCode.cpp" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Semantic_types.cpp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/TypeCheker.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/src/TypeCheker.cpp" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/ast.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/src/Ast.cpp" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/src/main.cpp" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/parser.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/src/Parser.cpp" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/scanner.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/src/Scanner.cpp" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/token.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/src/Token.cpp" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/visitor.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/src/Visitor.cpp" afterDir="false" />
+    <list default="true" id="44ce30e4-1f74-4bbc-a337-fe83a80c535e" name="Changes" comment="final fixes">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -75,6 +67,7 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "CMake Application.goc.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.RadMigrateCodeStyle": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
@@ -122,7 +115,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1796313632206</updated>
-      <workItem from="1796313633455" duration="2583000" />
+      <workItem from="1796313633455" duration="3705000" />
     </task>
     <task id="LOCAL-00001" summary="fixes">
       <option name="closed" value="true" />
@@ -132,16 +125,30 @@
       <option name="project" value="LOCAL" />
       <updated>1796314523897</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="final fixes">
+      <option name="closed" value="true" />
+      <created>1796319227452</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1796319227452</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
   </component>
+  <component name="VCPKGProject">
+    <isAutomaticCheckingOnLaunch value="false" />
+    <isAutomaticFoundErrors value="true" />
+    <isAutomaticReloadCMake value="true" />
+  </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Merge branch 'main' of https://github.com/R10-Mat/ProyectoCompiladoresGolang" />
     <MESSAGE value="fixes" />
-    <option name="LAST_COMMIT_MESSAGE" value="fixes" />
+    <MESSAGE value="final fixes" />
+    <option name="LAST_COMMIT_MESSAGE" value="final fixes" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
