@@ -22,8 +22,8 @@ if result.returncode != 0:
 print("Compilación exitosa")
 
 # Ejecutar
-input_dir = "inputs"
-output_dir = "outputs"
+input_dir = "../inputs"
+output_dir = "../outputs"
 os.makedirs(output_dir, exist_ok=True)
 
 # Descubre todos los inputN.txt presentes en inputs/ (no un rango fijo:

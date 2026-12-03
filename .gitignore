@@ -1,0 +1,13 @@
+*.exe
+*.out
+*.o
+*.obj
+cmake-build-*/
+build/
+
+output.s
+outputs/
+inputs/*_tokens.txt
+*.dot
+*.png
+!docs/*.png

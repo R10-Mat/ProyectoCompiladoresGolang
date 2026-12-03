@@ -2,7 +2,7 @@
 #define SCANNER_H
 
 #include <string>
-#include "token.h"
+#include "Token.h"
 using namespace std;
 
 class Scanner {

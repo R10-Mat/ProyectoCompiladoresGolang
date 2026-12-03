@@ -7,7 +7,7 @@
 #include <ostream>
 #include <unordered_map>
 #include <string>
-#include "visitor.h"
+#include "Visitor.h"
 #include "Semantic_types.h"
 #include "TypeCheker.h"
 

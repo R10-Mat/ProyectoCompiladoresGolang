@@ -2,12 +2,12 @@
 #include <fstream>
 #include <sstream>
 #include <string>
-#include "scanner.h"
-#include "parser.h"
-#include "ast.h"
-#include "visitor.h"
-#include "token.h"
-#include "GenCode.h"
+#include "../include/Scanner.h"
+#include "../include/Parser.h"
+#include "../include/Ast.h"
+#include "../include/Visitor.h"
+#include "../include/Token.h"
+#include "../include/GenCode.h"
 
 using namespace std;
 

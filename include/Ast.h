@@ -6,9 +6,9 @@
 #include <ostream>
 #include <vector>
 
-#include "visitor.h"
+#include "Visitor.h"
 #include "Semantic_types.h"
-#include "token.h"
+#include "Token.h"
 
 class ExpList;
 class ForClause;

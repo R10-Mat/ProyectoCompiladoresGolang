@@ -1,7 +1,0 @@
-=== STDOUT ===
-Fase lexica: OK
-Parseo exitoso
-Fase sintactica: OK
-
-=== STDERR ===
-Error semantico: variable no declarada 'y' usada en la funcion 'main'

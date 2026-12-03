@@ -7,7 +7,7 @@
 
 #include "Enviroment.h"
 #include "Semantic_types.h"
-#include "visitor.h"
+#include "Visitor.h"
 
 using namespace std;
 

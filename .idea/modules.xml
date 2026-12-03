@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/.idea/ProyectoCompiladoresC-.iml" filepath="$PROJECT_DIR$/.idea/ProyectoCompiladoresC-.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/go-to-x86-compiler.iml" filepath="$PROJECT_DIR$/.idea/go-to-x86-compiler.iml" />
     </modules>
   </component>
 </project>
