@@ -1,9 +1,9 @@
 #include <iostream>
 #include <stdexcept>
-#include "token.h"
-#include "scanner.h"
-#include "ast.h"
-#include "parser.h"
+#include "../include/Token.h"
+#include "../include/Scanner.h"
+#include "../include/Ast.h"
+#include "../include/Parser.h"
 
 using namespace std;
 
@@ -72,7 +72,7 @@ bool Parser::isAtEnd() {
 
 
 // ----------------------------------------------------------------------
-// Parte Rayhan: global y types
+// Global y types
 // ----------------------------------------------------------------------
 Programa* Parser::parseProgram() {
     // Program = { TopLevelDecl ";" }  -> cero o mas, cada uno terminado en ";"
@@ -337,7 +337,7 @@ ExpList *Parser::parseExpList() {
     return a;
 }
 // ----------------------------------------------------------------------
-// Parte Bruno: Blocks y Statements
+// Blocks y Statements
 // ----------------------------------------------------------------------
 Block *Parser::parseBlock() {
     // Block = "{" StatementList "}"
@@ -612,7 +612,7 @@ ForClause *Parser::parseForClause(Exp* primera_exp) {
 }
 
 // ----------------------------------------------------------------------
-// Parte Nico: Expresion
+// Expressions
 // ----------------------------------------------------------------------
 Exp* Parser::parseExp() {
     Exp* left = parseAndExpr();

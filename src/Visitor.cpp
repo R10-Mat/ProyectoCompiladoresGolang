@@ -1,10 +1,8 @@
-#include <iostream>
-#include "ast.h"
-#include "visitor.h"
-#include "Semantic_types.h"
+#include "../include/Ast.h"
+#include "../include/Visitor.h"
+#include "../include/Semantic_types.h"
 using namespace std;
 // -------------------------- Metodos Accept ----------------------------------
-// Parte rayhan //
 void Programa::accept(Visitor *visitor) { visitor->visit(this); }
 void FunctionDecl::accept(Visitor *visitor) { visitor->visit(this); }
 void MethodDecl::accept(Visitor *visitor) { visitor->visit(this); }
@@ -36,7 +34,6 @@ Semantic_types ExpList::accept(Visitor *visitor) {
     return tipo;
 }
 
-// Parte bruno //
 Semantic_types Block::accept(Visitor *visitor)    {return visitor->visit(this);}
 Semantic_types StmtList::accept(Visitor *visitor) { return visitor->visit(this);}
 Semantic_types DeclarationStmt::accept(Visitor *visitor) {return visitor->visit(this);}
@@ -52,7 +49,7 @@ Semantic_types SwitchStmt::accept(Visitor *visitor) {return visitor->visit(this)
 Semantic_types ExpCaseClause::accept(Visitor *visitor) {return visitor->visit(this);}
 Semantic_types ForStmt::accept(Visitor *visitor) {return visitor->visit(this);}
 Semantic_types ForClause::accept(Visitor *visitor) {return visitor->visit(this);}
-// Parte Nico //
+
 Semantic_types BinaryExp::accept(Visitor *visitor) { return visitor->visit(this); }
 Semantic_types UnaryExprExp::accept(Visitor *visitor) { return visitor->visit(this); }
 Semantic_types ParenExp::accept(Visitor *visitor) { return visitor->visit(this); }

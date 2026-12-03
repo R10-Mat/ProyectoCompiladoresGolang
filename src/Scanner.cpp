@@ -1,8 +1,8 @@
 #include <iostream>
 #include <cstring>
 #include <fstream>
-#include "token.h"
-#include "scanner.h"
+#include "../include/Token.h"
+#include "../include/Scanner.h"
 
 #include <unordered_map>
 

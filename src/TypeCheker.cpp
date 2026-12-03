@@ -2,8 +2,8 @@
 // Created by Usuario on 21/6/2026.
 //
 
-#include "TypeCheker.h"
-#include "ast.h"
+#include "../include/TypeCheker.h"
+#include "../include/Ast.h"
 
 // =============================================================================
 // TypeCheckerVisitor — Análisis semántico
@@ -85,7 +85,6 @@ void TypeChekerVisitor::TypeCheker(Programa *programa) {
     visit(programa);
 }
 
-// Parte Rayhan //
 
 Semantic_types TypeChekerVisitor::visit(Programa *programa) {
     // Pasada 1: reservar los nombres declarados con "type" para permitir
@@ -388,7 +387,6 @@ Semantic_types TypeChekerVisitor::visit(ParameterDecl *parameter_decl) {
     return parameter_decl->type->accept(this);
 }
 
-//  Parte Bruno //
 Semantic_types TypeChekerVisitor::visit(Block* block) {
     entorno.add_level();
 
@@ -669,7 +667,6 @@ Semantic_types TypeChekerVisitor::visit(ForClause *for_clause) {
 
     return Semantic_types(Semantic_types::VOID);
 }
-// Parte Nico //
 
 Semantic_types TypeChekerVisitor::visit(BasicLitExp *basic_lit_exp) {
     switch (basic_lit_exp->tipoLiteral) {

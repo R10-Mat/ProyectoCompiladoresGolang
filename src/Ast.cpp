@@ -1,10 +1,10 @@
-#include "ast.h"
+#include "../include/Ast.h"
 #include <iostream>
 
 using namespace std;
 
 // ----------------------------------------------------------------------
-// Parte Rayhan: global y types
+//  Global y types
 // ----------------------------------------------------------------------
 
 Programa::Programa() {}
@@ -68,7 +68,7 @@ ExpList::ExpList() {}
 ExpList::~ExpList() { for (auto e : lista_exp) delete e; }
 
 // ----------------------------------------------------------------------
-// Parte Bruno: Blocks y Statements
+// Blocks y Statements
 // ----------------------------------------------------------------------
 // Los campos opcionales de la gramatica (ej: los tres campos de ForClause,
 // o cuerpo_else/if_anidado de IfStmt) pueden quedar sin asignar cuando esa
@@ -125,7 +125,7 @@ ForClause::ForClause() : asignacion1(nullptr), expresion(nullptr), asignacion2(n
 ForClause::~ForClause() {delete expresion; delete asignacion1; delete asignacion2; delete inc_dec_stmt;}
 
 // ----------------------------------------------------------------------
-// Parte Nico: Expresion , en proceso
+// Expressions
 // ----------------------------------------------------------------------
 // Exp ────────────────────────────────────────────────
 

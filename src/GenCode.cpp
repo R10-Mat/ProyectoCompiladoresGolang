@@ -2,8 +2,8 @@
 // Created by Usuario on 21/6/2026.
 //
 
-#include "GenCode.h"
-#include "ast.h"
+#include "../include/GenCode.h"
+#include "../include/Ast.h"
 #include <iostream>
 #include <sstream>
 #include <unordered_set>
@@ -409,7 +409,6 @@ void GenCode::generar(Programa* programa) {
     programa->accept(this);
 }
 
-// Parte Rayhan //
 
 Semantic_types GenCode::visit(Programa* programa) {
     out << ".data\n";
@@ -666,7 +665,6 @@ Semantic_types GenCode::visit(PointerType* pointer_type) { return tipos.visit(po
 Semantic_types GenCode::visit(ParameterList* parameter_list) { return tipos.visit(parameter_list); }
 Semantic_types GenCode::visit(ParameterDecl* parameter_decl) { return tipos.visit(parameter_decl); }
 
-//  Parte Bruno //
 
 Semantic_types GenCode::visit(Block* block) {
     if (block->lista_statements) block->lista_statements->accept(this);
@@ -883,7 +881,6 @@ Semantic_types GenCode::visit(ForClause* for_clause) {
     return Semantic_types(Semantic_types::VOID);
 }
 
-// Parte Nico //
 
 Semantic_types GenCode::visit(BasicLitExp* basic_lit_exp) {
     switch (basic_lit_exp->tipoLiteral) {
