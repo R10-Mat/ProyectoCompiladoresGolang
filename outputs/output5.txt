@@ -1,8 +1,0 @@
-=== STDOUT ===
-Fase lexica: OK
-Parseo exitoso
-Fase sintactica: OK
-Fase semantica: OK
-Fase de generacion de codigo: OK
-
-=== STDERR ===
